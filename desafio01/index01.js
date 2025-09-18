@@ -1,4 +1,3 @@
-// Singleton Pattern Implementation
 class DatabaseConnection {
   constructor() {
     if (DatabaseConnection.instance) {
@@ -28,17 +27,16 @@ class DatabaseConnection {
   }
 }
 
-// Demonstração do Singleton
 console.log("=== Singleton Pattern Demo ===");
 
 const db1 = new DatabaseConnection();
 db1.connect("mongodb://localhost:27017/myapp");
 
-const db2 = new DatabaseConnection(); // Mesma instância!
-console.log("db1 === db2:", db1 === db2); // true
+const db2 = new DatabaseConnection(); 
+console.log("db1 === db2:", db1 === db2); 
 
 console.log("Status db1:", db1.getStatus());
-console.log("Status db2:", db2.getStatus()); // Mesmo status!
+console.log("Status db2:", db2.getStatus()); 
 
-db2.connect("postgresql://localhost:5432/myapp"); // Modifica a mesma instância
+db2.connect("postgresql://localhost:5432/myapp"); 
 console.log("Status após mudança:", db1.getStatus());

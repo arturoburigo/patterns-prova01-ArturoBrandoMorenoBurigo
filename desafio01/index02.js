@@ -1,4 +1,3 @@
-// Builder Pattern Implementation
 class Pizza {
   constructor() {
     this.base = null;
@@ -54,10 +53,8 @@ class PizzaBuilder {
   }
 }
 
-// Demonstração do Builder Pattern
 console.log("=== Builder Pattern Demo ===");
 
-// Pizza Margherita
 const margherita = new PizzaBuilder()
   .setBase("fina")
   .setMolho("tomate")
@@ -68,7 +65,6 @@ const margherita = new PizzaBuilder()
 console.log("Pizza Margherita:");
 margherita.show();
 
-// Pizza Personalizada
 const pizzaPersonalizada = new PizzaBuilder()
   .setBase("grossa")
   .setMolho("barbecue")
@@ -82,7 +78,6 @@ const pizzaPersonalizada = new PizzaBuilder()
 console.log("\nPizza Personalizada:");
 pizzaPersonalizada.show();
 
-// Pizza Vegetariana
 const vegetariana = new PizzaBuilder()
   .setBase("integral")
   .setMolho("tomate")
